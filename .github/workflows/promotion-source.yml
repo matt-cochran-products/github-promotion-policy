@@ -43,7 +43,7 @@ jobs:
           backmerge=false
           if [ "$SAME_REPO" = "true" ]; then
             case "$REPOSITORY" in
-              matt-cochran-products/infra|matt-cochran-products/business-ops|matt-cochran-products/mcproductlabs-site)
+              matt-cochran-products/infra|matt-cochran-products/business-ops|matt-cochran-products/mcproductlabs-site|matt-cochran-products/journeeze-saas)
                 case "$HEAD_REF" in staging|main) backmerge=true ;; esac
                 ;;
             esac
